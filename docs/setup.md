@@ -1,3 +1,4 @@
+
 # Setup Guide
 
 ## Prerequisites
@@ -11,9 +12,4 @@
 git clone <repo-url>
 cd cse103-lab-LAB3
 python3 src/main.py
-
-4. Scroll down to **Commit changes**.
-5. Commit message:
-
-```text
-docs: add project setup guide
+```
